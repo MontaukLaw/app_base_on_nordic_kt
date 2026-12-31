@@ -42,4 +42,5 @@ dependencies {
     implementation(libs.slf4j.timber)
     // implementation(libs.play.services.maps)
     debugImplementation(libs.leakcanary)
+    testImplementation(libs.junit4)
 }
